@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DevConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>DevConnect</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Grow Your Business Digitally</h1>
+    <p>We build modern websites and apps.</p>
+    <button onclick="goContact()">Contact Now</button>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+
+    <div class="box">Web Development</div>
+    <div class="box">App Development</div>
+    <div class="box">UI/UX Design</div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+
+    <form action="http://localhost:8080/contact" method="POST">
+
+        <input type="text" name="name" placeholder="Enter Name" required>
+
+        <input type="email" name="email" placeholder="Enter Email" required>
+
+        <textarea name="message" placeholder="Enter Message"></textarea>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>Made by Gaurav</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

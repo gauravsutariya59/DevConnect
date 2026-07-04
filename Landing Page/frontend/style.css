@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#1e293b;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:150px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    background:blue;
+    color:white;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+.services{
+    padding:50px;
+    text-align:center;
+}
+
+.box{
+    margin:20px auto;
+    padding:20px;
+    width:250px;
+    background:#334155;
+    border-radius:10px;
+}
+
+.contact{
+    padding:50px;
+    text-align:center;
+}
+
+form{
+    width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, textarea{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
